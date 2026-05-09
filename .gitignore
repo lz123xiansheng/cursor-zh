@@ -1,0 +1,6 @@
+# Cursor-ZH 项目
+.cursor/
+.DS_Store
+*.bak
+*.swp
+*~
